@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRYPTO.TRACK - 暗号通貨価格追跡</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">CRYPTO.TRACK</div>
+        <div class="nav-links">
+            <a href="#hero">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#prices">PRICES</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-number">01</div>
+            <div class="hero-text">
+                <p class="hero-subtitle">REAL-TIME TRACKING</p>
+                <h1 class="hero-title">暗号通貨の世界へようこそ</h1>
+                <p class="hero-description">
+                    リアルタイムで暗号通貨の価格を追跡。<br>
+                    ビットコイン、イーサリアムなど主要通貨の最新情報をお届けします。
+                </p>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">ABOUT <span>CRYPTO.TRACK</span></h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>最新の暗号通貨情報を<br>あなたの手に</h3>
+                <p>
+                    私たちは、暗号通貨市場の透明性と<br>
+                    アクセシビリティの向上を目指しています。<br>
+                    CoinGecko APIを活用し、正確で信頼性の高い<br>
+                    価格情報をリアルタイムで提供します。
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <span class="feature-number">01</span>
+                        <span class="feature-text">リアルタイム更新</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">02</span>
+                        <span class="feature-text">複数通貨対応</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">03</span>
+                        <span class="feature-text">シンプルUI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="resource/photo1.jpg" alt="Crypto Architecture">
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices Section -->
+    <section id="prices" class="prices-section">
+        <h2 class="section-title">CURRENT <span>PRICES</span></h2>
+        <div id="container"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">CRYPTO.TRACK</div>
+            <p>&copy; 2025 Crypto Track. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
